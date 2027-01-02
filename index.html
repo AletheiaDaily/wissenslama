@@ -81,9 +81,9 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:6
 <section class="band porto" aria-labelledby="portotitel">
   <div class="innen">
     <div>
-      <h2 id="portotitel">Ein Brief kostete 1998 noch 56 Cent. 2026 waren es 95.</h2>
+      <h2 id="portotitel">Ein Brief kostete 1998 noch 56 Cent. 2027 sind es 115.</h2>
       <p>So fangen viele Folgen an: mit einem Preis, den jeder kennt. Dann zeigen wir, was sich verändert hat und warum. <a href="https://www.instagram.com/reel/DgR5KofswOG/">Folge zum Briefporto ansehen</a></p>
-      <p class="quelle">Standardbrief im Inland, Porto in Cent. 1998 galten 1,10 DM, umgerechnet 56 Cent. Daten: © Statistisches Bundesamt (Destatis), 2026</p>
+      <p class="quelle">Standardbrief im Inland, Porto in Cent. 1998 galten 1,10 DM, umgerechnet 56 Cent. Ab 1. Januar 2027 vorläufig angeordnet: Bundesnetzagentur, BK5-26/023. Davor: © Statistisches Bundesamt (Destatis), 2026</p>
     </div>
     <ol class="balken" id="balken" aria-label="Porto für einen Standardbrief in Cent nach Jahr"></ol>
   </div>
@@ -190,14 +190,14 @@ a:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:6
 
 <script>
 {
-const porto=[[1998,56],[2003,55],[2013,58],[2014,60],[2015,62],[2016,70],[2019,80],[2022,85],[2025,95]];
-document.getElementById('balken').innerHTML=porto.map(([j,c])=>`<li><b>${c}</b><i style="height:${c/95*82}%"></i>${j}</li>`).join('');
+const porto=[[1998,56],[2003,55],[2013,58],[2014,60],[2015,62],[2016,70],[2019,80],[2022,85],[2025,95],[2027,115]];
+document.getElementById('balken').innerHTML=porto.map(([j,c])=>`<li><b>${c}</b><i style="height:${c/115*82}%"></i>${j}</li>`).join('');
 const r='https://www.instagram.com/reel/';
 const folgen=[
-['Was das Weihnachtslied kostet','Unser erstes Erklärvideo mit Stimme: was die Geschenke aus einem alten Weihnachtslied heute kosten','DhVKZVBBCO0'],
-['Mieten in der EU','Die zehn größten Anstiege seit 2009, und wo Deutschland steht','Dg4hJpJokFq'],
-['Weihnachtsbäume aus dem Ausland','2025 kamen gut zwei Millionen nach Deutschland, die meisten aus Dänemark','DhXrwPmpi-y'],
-['Die Maß auf dem Oktoberfest','Was seit 1980 im Preis steckt','DfKwxTPkm2t']];
+['100 € von 2002','Was kauften sie 2025 noch? Rund 36 € Kaufkraft gingen verloren','DhqZ-p_vmYm'],
+['Ab 1. Januar 2027','Porto, Energiesteuer, Tabaksteuer, Mindestlohn, Minijob-Grenze','DhpqSsoTWAq'],
+['Als der Wein noch Steuer zahlte','Wusstest du, dass es auf Wein einmal eine eigene Steuer gab?','DhsROF6BrrD'],
+['Heizöl in der EU','Die 10 teuersten Länder, und wo steht Deutschland?','Dg2BMGaNWX3']];
 document.getElementById('liste').innerHTML=folgen.map(([t,s,k])=>`<li><a href="${r+k}/"><h3>${t}</h3><span>${s}</span><em>Ansehen</em></a></li>`).join('');
 }
 </script>
